@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poornam Jaiswal | PGDM Student — Marketing & Finance</title>
+  <meta name="description" content="Personal E-Portfolio of Poornam Jaiswal, PGDM Student (2026–2028) at Fortune Institute of International Business (FIIB), exploring the intersection of marketing strategy, financial analysis, and business decision-making." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155',
+            },
+            accent: {
+              600: '#1D4ED8',
+              700: '#1E40AF',
+              50: '#EFF6FF',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="#home" class="font-display font-bold text-lg tracking-tight text-slate-900 flex items-center gap-2">
+          <span class="w-8 h-8 rounded-lg bg-slate-900 text-white flex items-center justify-center text-sm font-bold">PJ</span>
+          <span>Poornam Jaiswal</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <a href="#about" class="hover:text-blue-700 transition-colors">About</a>
+          <a href="#education" class="hover:text-blue-700 transition-colors">Education</a>
+          <a href="#skills" class="hover:text-blue-700 transition-colors">Skills</a>
+          <a href="#projects" class="hover:text-blue-700 transition-colors">Projects</a>
+          <a href="#certifications" class="hover:text-blue-700 transition-colors">Certifications</a>
+          <a href="#activities" class="hover:text-blue-700 transition-colors">Activities</a>
+          <a href="#contact" class="px-4 py-2 rounded-lg bg-slate-900 text-white hover:bg-blue-700 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#about" class="block py-2 hover:text-blue-700">About</a>
+      <a href="#education" class="block py-2 hover:text-blue-700">Education</a>
+      <a href="#skills" class="block py-2 hover:text-blue-700">Skills</a>
+      <a href="#projects" class="block py-2 hover:text-blue-700">Projects</a>
+      <a href="#certifications" class="block py-2 hover:text-blue-700">Certifications</a>
+      <a href="#activities" class="block py-2 hover:text-blue-700">Activities</a>
+      <a href="#resume" class="block py-2 hover:text-blue-700">Resume</a>
+      <a href="#contact" class="block py-2 text-blue-700 font-semibold">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-14 pb-20 md:pt-20 md:pb-24 bg-white border-b border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left Text Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200/80 text-blue-800 text-xs font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+            PGDM (2026–2028) • Fortune Institute of International Business (FIIB)
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            Poornam Jaiswal
+          </h1>
+
+          <p class="text-lg sm:text-xl font-medium text-slate-700">
+            PGDM Student | Marketing &amp; Finance
+          </p>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl border-l-4 border-blue-700 pl-4 italic">
+            “Exploring the intersection of marketing strategy, financial analysis and business decision-making.”
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 text-sm text-slate-600 pt-1">
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Delhi, India
+            </span>
+            <span class="text-slate-300">|</span>
+            <span>BBA Finance, Lloyd Institute of Management &amp; Technology (2026)</span>
+          </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#projects" class="px-5 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-blue-700 transition-colors shadow-sm">
+              Explore Projects
+            </a>
+            <a href="#resume" class="px-5 py-3 rounded-xl bg-white border border-slate-300 text-slate-800 text-sm font-semibold hover:border-slate-900 transition-colors">
+              Resume &amp; Profile
+            </a>
+            <a href="#contact" class="px-5 py-3 rounded-xl text-slate-600 hover:text-slate-900 text-sm font-semibold transition-colors">
+              Get in Touch →
+            </a>
+          </div>
+
+          <!-- Social Links Row -->
+          <div class="flex flex-wrap items-center gap-3 pt-3">
+            <a href="https://www.linkedin.com/in/poornam-jaiswal-02b80a298/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="p-2.5 rounded-lg border border-slate-200 text-slate-600 hover:text-blue-700 hover:border-blue-300 transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="https://github.com/poornam9569" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2.5 rounded-lg border border-slate-200 text-slate-600 hover:text-slate-900 hover:border-slate-400 transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            </a>
+            <a href="https://www.kaggle.com/poornam004" target="_blank" rel="noopener noreferrer" aria-label="Kaggle" class="px-3 py-2.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-600 hover:text-sky-600 hover:border-sky-300 transition-colors">
+              Kaggle
+            </a>
+            <a href="mailto:28-poornam.jaiswal@fiib.edu.in" aria-label="Email" class="px-3 py-2.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-600 hover:text-blue-700 hover:border-blue-300 transition-colors">
+              28-poornam.jaiswal@fiib.edu.in
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Profile Photo Column -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative w-72 sm:w-80">
+            <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 shadow-lg">
+              <img 
+                src="Formal Picture.jpg" 
+                alt="Poornam Jaiswal — Formal Profile Portrait" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.style.display='none'; document.getElementById('photo-fallback').classList.remove('hidden');"
+              />
+              <div id="photo-fallback" class="hidden w-full h-full flex flex-col items-center justify-center bg-slate-800 text-white p-6 text-center">
+                <span class="font-display text-4xl font-bold mb-2">PJ</span>
+                <p class="text-sm font-medium">Poornam Jaiswal</p>
+                <p class="text-xs text-slate-300 mt-1">Place <code>Formal Picture.jpg</code> in the root folder</p>
+              </div>
+            </div>
+            <div class="mt-3 bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs text-slate-600 flex items-center justify-between">
+              <span class="font-semibold text-slate-800">FIIB New Delhi</span>
+              <span>PGDM Batch 2026–2028</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="py-16 md:py-20 fade-up">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-2">Profile Overview</p>
+          <h2 class="font-display text-3xl font-bold text-slate-900">About Me</h2>
+          <div class="mt-6 p-5 rounded-2xl bg-white border border-slate-200/90 shadow-sm">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Areas of Interest</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs font-medium">Marketing Strategy</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs font-medium">Consumer Behaviour</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs font-medium">Financial Analysis</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs font-medium">Business Development</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs font-medium">Business Strategy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-sm space-y-4 text-slate-600 leading-relaxed text-base">
+          <p>
+            I am a PGDM student at the Fortune Institute of International Business (FIIB), with an academic background in Business Administration and a strong interest in Marketing and Finance.
+          </p>
+          <p>
+            I am interested in understanding how businesses grow, how customers make decisions, and how financial insights support better business strategies. I particularly enjoy exploring consumer behaviour, market trends, brand positioning and practical business problems.
+          </p>
+          <p>
+            Through academic projects, case studies and team activities, I have been developing my understanding of marketing strategy, financial analysis, business research and data-driven decision-making. I enjoy learning through practical assignments, collaborating with teams and turning business observations into meaningful recommendations.
+          </p>
+          <p>
+            Beyond academics, I value continuous learning, taking initiative and improving my communication and presentation skills. My goal is to build a career where I can combine marketing understanding with financial knowledge to contribute to business growth and informed decision-making.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-16 md:py-20 bg-white border-y border-slate-200/70 fade-up">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <p class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-2">Academic Background</p>
+        <h2 class="font-display text-3xl font-bold text-slate-900">Education</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="education-grid"></div>
+    </div>
+  </section>
+
+  <!-- Skills & Proficiency Section -->
+  <section id="skills" class="py-16 md:py-20 fade-up">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <p class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-2">Core Capabilities</p>
+        <h2 class="font-display text-3xl font-bold text-slate-900">Skills &amp; Proficiency</h2>
+        <p class="text-sm text-slate-600 mt-2">Self-assessed proficiency across analytical tools, platforms, and marketing frameworks.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Technical Skills -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-sm">
+          <div class="flex items-center justify-between mb-6">
+            <h3 class="font-display text-lg font-bold text-slate-900">Technical &amp; Analytical Skills</h3>
+            <span class="text-xs font-medium text-slate-500">9 Tools &amp; Platforms</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="technical-skills-list"></div>
+        </div>
+
+        <!-- Marketing Skills -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-sm">
+          <div class="flex items-center justify-between mb-6">
+            <h3 class="font-display text-lg font-bold text-slate-900">Marketing &amp; Strategy Skills</h3>
+            <span class="text-xs font-medium text-slate-500">4 Core Areas</span>
+          </div>
+          <div class="space-y-4" id="marketing-skills-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16 md:py-20 bg-white border-y border-slate-200/70 fade-up">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-2">Applied Learning &amp; Research</p>
+          <h2 class="font-display text-3xl font-bold text-slate-900">Projects Portfolio</h2>
+          <p class="text-sm text-slate-600 mt-2">Structured overview of completed academic coursework, ongoing capstone work, and technical repositories.</p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200 self-start">
+          <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-sm transition-all">All</button>
+          <button data-filter="completed" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-all">Completed (7)</button>
+          <button data-filter="ongoing" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-all">Capstone Ongoing (4)</button>
+          <button data-filter="technical" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-all">Technical</button>
+        </div>
+      </div>
+
+      <!-- 1. Academic Projects – Completed -->
+      <div id="group-completed" class="project-group mb-14">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b border-slate-200">
+          <div class="flex items-center gap-3">
+            <h3 class="font-display text-xl font-bold text-slate-900">Academic Projects</h3>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+              Completed
+            </span>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1wRMQgeO_bVdYFRLRxRC-Ns5qPXgOYIPb?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-900">
+            Open Academic Projects Drive Folder ↗
+          </a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="completed-projects-grid"></div>
+      </div>
+
+      <!-- 2. Capstone Projects – Ongoing -->
+      <div id="group-ongoing" class="project-group mb-14">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b border-slate-200">
+          <div class="flex items-center gap-3">
+            <h3 class="font-display text-xl font-bold text-slate-900">Capstone Projects</h3>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+              In Progress
+            </span>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1KpJ0RiTp3MAq0jaS2Ed3BLP7CAGdez_E?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-900">
+            Open Capstone Projects Drive Folder ↗
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="ongoing-projects-grid"></div>
+      </div>
+
+      <!-- 3. Technical Projects -->
+      <div id="group-technical" class="project-group">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b border-slate-200">
+          <div class="flex items-center gap-3">
+            <h3 class="font-display text-xl font-bold text-slate-900">Technical Projects</h3>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+              Repository &amp; Evidence Folder
+            </span>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1u7AwqW3tpaoz-FoIsh1eTTyM_z2HZOet?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-900">
+            Open Technical Projects Drive Folder ↗
+          </a>
+        </div>
+
+        <div class="bg-slate-50 border border-dashed border-slate-300 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-2xl">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wider text-slate-500">Portfolio Placeholder — Technical Documentation</span>
+            <h4 class="font-display text-base font-bold text-slate-900">Technical Project Files &amp; Code Notebooks</h4>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Dedicated technical project case studies will be listed here once supporting files are published in the repository folder. You can browse the linked Google Drive folder or visit GitHub and Kaggle for ongoing practice work.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="https://drive.google.com/drive/folders/1u7AwqW3tpaoz-FoIsh1eTTyM_z2HZOet?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-blue-700 transition-colors">
+              View Evidence Folder
+            </a>
+            <a href="https://github.com/poornam9569" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-800 text-xs font-semibold hover:border-slate-900 transition-colors">
+              GitHub Profile
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="py-16 md:py-20 fade-up">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-2">Continuous Learning</p>
+          <h2 class="font-display text-3xl font-bold text-slate-900">Certifications</h2>
+          <p class="text-sm text-slate-600 mt-2">Nine verified LinkedIn Learning certificates across AI workflows, business analysis, finance, and developer tools.</p>
+        </div>
+        <a href="https://drive.google.com/drive/folders/16-Pn5SDCoX0DtprYj7uZflEYGHKWyqAM?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-xs font-semibold text-slate-800 hover:border-slate-900 transition-colors self-start">
+          View All Certificates Folder ↗
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="certifications-grid"></div>
+    </div>
+  </section>
+
+  <!-- Activities & Experiences + Resume Section -->
+  <section id="activities" class="py-16 md:py-20 bg-white border-y border-slate-200/70 fade-up">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+        <!-- Left: Activities & Experiences -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-1">Campus &amp; Practical Exposure</p>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900">Activities &amp; Experiences</h2>
+            </div>
+            <a href="https://drive.google.com/drive/folders/1MjJk10DLFii3ASm_wnkmhas3d-pCzgOT?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-blue-700 hover:text-blue-900 inline-flex items-center gap-1">
+              Activity Folder →
+            </a>
+          </div>
+          <p class="text-sm text-slate-600">
+            Hands-on participation and experiential learning engagements during the PGDM programme.
+          </p>
+          <div class="space-y-4" id="activities-list"></div>
+        </div>
+
+        <!-- Right: Resume & Profile -->
+        <div id="resume" class="lg:col-span-5">
+          <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 h-full flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-200/70 text-slate-700 text-xs font-semibold">
+                Curriculum Vitae
+              </div>
+              <h3 class="font-display text-2xl font-bold text-slate-900">Resume &amp; Profile</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                My resume documents my academic qualifications in PGDM (Marketing &amp; Finance) and BBA Finance, verified LinkedIn Learning certifications, technical tools, and academic project work.
+              </p>
+
+              <div class="p-4 rounded-xl bg-white border border-dashed border-slate-300 text-xs text-slate-600 space-y-1.5">
+                <p class="font-semibold text-slate-800">Resume PDF Status: Pending Upload</p>
+                <p>The direct PDF download button will be enabled once the updated photo-free resume PDF is uploaded to the profile folder.</p>
+              </div>
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-slate-200 flex flex-col sm:flex-row gap-3">
+              <a href="https://drive.google.com/drive/folders/1nqsu6lZNA91559SZv3aguX5PauWyl87g?usp=sharing" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-4 py-3 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-blue-700 transition-colors">
+                Open Resume Folder
+              </a>
+              <a href="mailto:28-poornam.jaiswal@fiib.edu.in?subject=Request%20for%20Resume%20-%20Poornam%20Jaiswal" class="flex-1 text-center px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-800 text-xs font-semibold hover:border-slate-900 transition-colors">
+                Request Resume via Email
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 md:py-20 fade-up">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-slate-900 rounded-3xl p-8 sm:p-12 text-white">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <p class="text-xs font-bold uppercase tracking-wider text-blue-400">Connect &amp; Collaborate</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold">Get in Touch</h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
+              Open to summer internship opportunities, campus placement discussions, and conversations around marketing strategy, consumer insights, and financial analysis.
+            </p>
+            <div class="pt-2">
+              <a href="mailto:28-poornam.jaiswal@fiib.edu.in" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition-colors">
+                28-poornam.jaiswal@fiib.edu.in
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3">
+            <a href="https://www.linkedin.com/in/poornam-jaiswal-02b80a298/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-xl bg-slate-800/90 hover:bg-slate-800 border border-slate-700 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-lg bg-blue-600/20 text-blue-400 flex items-center justify-center font-bold text-sm">in</span>
+                <div>
+                  <p class="text-sm font-semibold text-white">LinkedIn</p>
+                  <p class="text-xs text-slate-400">Professional Network</p>
+                </div>
+              </div>
+              <span class="text-slate-400 text-sm">↗</span>
+            </a>
+
+            <a href="https://github.com/poornam9569" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-xl bg-slate-800/90 hover:bg-slate-800 border border-slate-700 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-lg bg-slate-700 text-slate-200 flex items-center justify-center font-bold text-xs">GH</span>
+                <div>
+                  <p class="text-sm font-semibold text-white">GitHub</p>
+                  <p class="text-xs text-slate-400">github.com/poornam9569</p>
+                </div>
+              </div>
+              <span class="text-slate-400 text-sm">↗</span>
+            </a>
+
+            <a href="https://www.kaggle.com/poornam004" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-xl bg-slate-800/90 hover:bg-slate-800 border border-slate-700 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-sm">K</span>
+                <div>
+                  <p class="text-sm font-semibold text-white">Kaggle</p>
+                  <p class="text-xs text-slate-400">kaggle.com/poornam004</p>
+                </div>
+              </div>
+              <span class="text-slate-400 text-sm">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>© 2026 Poornam Jaiswal • PGDM (2026–2028), Fortune Institute of International Business (FIIB), Delhi, India.</p>
+      <a href="#home" class="hover:text-slate-900">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Main Application Script -->
+  <script src="app.js"></script>
+</body>
+</html>

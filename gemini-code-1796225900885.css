@@ -1,0 +1,28 @@
+/* Base Theme & Typography Enhancements */
+body {
+  background-color: #F8FAFC;
+  color: #0F172A;
+}
+
+/* Interactive Card Elevation */
+.card-hover {
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.08);
+  border-color: #CBD5E1;
+}
+
+/* Subtle Scroll-Reveal Animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
